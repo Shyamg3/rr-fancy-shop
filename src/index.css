@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme {
+  --color-primary: #111111;
+  --color-gold: #d4af37;
+  --color-gold-light: #e8c96a;
+  --color-background: #faf8f5;
+  --color-surface: #ffffff;
+  --color-text: #222222;
+  --color-text-muted: #5c5c5c;
+  --color-accent: #c58c85;
+  --color-border: #e8e4df;
+
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --shadow-soft: 0 4px 24px -4px rgb(17 17 17 / 0.08);
+  --shadow-lift: 0 12px 40px -12px rgb(17 17 17 / 0.14);
+  --shadow-gold: 0 8px 32px -8px rgb(212 175 55 / 0.35);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-body text-text antialiased;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--color-gold) 35%, transparent);
+    color: var(--color-primary);
+  }
+}
